@@ -1,0 +1,13 @@
+# Build output
+build/
+/sim
+/test_*
+*.o
+
+# Images written by the simulator
+frames/
+*.bmp
+
+# Editor and system files
+.vscode/
+.DS_Store
